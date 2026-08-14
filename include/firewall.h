@@ -27,10 +27,13 @@ typedef struct {
     char log_file[256];
 } firewall_config_t;
 
+struct filter_rule;
+
 // Main firewall structure
 typedef struct {
     firewall_state_t state;
     firewall_config_t config;
+    struct filter_rule *rules;
     HANDLE thread_handle;
     int stop_flag;
 } firewall_t;

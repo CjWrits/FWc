@@ -1,0 +1,13 @@
+[2026-08-14 12:47:24] [INFO   ] Packet filter initialized
+[2026-08-14 12:47:24] [INFO   ] Rule manager module initialized
+[2026-08-14 12:47:24] [INFO   ] Added new rule: Block NetBIOS / RPC Endpoint Mapper Inbound
+[2026-08-14 12:47:24] [INFO   ] Added new rule: Block SMB / CIFS Direct Host Inbound
+[2026-08-14 12:47:24] [INFO   ] Added new rule: Block RDP Remote Desktop Inbound
+[2026-08-14 12:47:24] [INFO   ] Added new rule: Allow HTTP Web Outbound
+[2026-08-14 12:47:24] [INFO   ] Added new rule: Allow HTTPS Secure Web Outbound
+[2026-08-14 12:47:24] [INFO   ] Added new rule: Allow DNS Query Outbound
+[2026-08-14 12:47:24] [INFO   ] Loaded 6 rule(s) from config/default_rules.conf
+[2026-08-14 12:47:24] [INFO   ] Network monitor initialized
+[2026-08-14 12:47:24] [INFO   ] Firewall engine initialized successfully
+[2026-08-14 12:47:24] [INFO   ] Saved 6 rule(s) to config/default_rules.conf
+[2026-08-14 12:47:24] [INFO   ] Cleared all rules

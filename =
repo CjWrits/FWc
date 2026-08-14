@@ -1,0 +1,64 @@
+[2026-08-14 23:54:05] [INFO   ] Packet filter initialized
+[2026-08-14 23:54:05] [INFO   ] Rule manager module initialized
+[2026-08-14 23:54:05] [INFO   ] Added new rule: Block NetBIOS / RPC Endpoint Mapper Inbound
+[2026-08-14 23:54:05] [INFO   ] Added new rule: Block SMB / CIFS Direct Host Inbound
+[2026-08-14 23:54:05] [INFO   ] Added new rule: Block RDP Remote Desktop Inbound
+[2026-08-14 23:54:05] [INFO   ] Added new rule: Allow HTTP Web Outbound
+[2026-08-14 23:54:05] [INFO   ] Added new rule: Allow HTTPS Secure Web Outbound
+[2026-08-14 23:54:05] [INFO   ] Added new rule: Allow DNS Query Outbound
+[2026-08-14 23:54:05] [INFO   ] Loaded 6 rule(s) from config/default_rules.conf
+[2026-08-14 23:54:05] [INFO   ] Network monitor initialized
+[2026-08-14 23:54:05] [INFO   ] Firewall engine initialized successfully
+[2026-08-14 23:54:39] [INFO   ] Starting firewall engine...
+[2026-08-14 23:54:39] [INFO   ] Network monitor initialized
+[2026-08-14 23:54:39] [INFO   ] Raw socket restricted (requires elevated administrator privileges). Operating network traffic sampler engine.
+[2026-08-14 23:54:39] [INFO   ] Firewall started and active
+[2026-08-14 23:55:47] [INFO   ] Stopping firewall engine...
+[2026-08-14 23:55:47] [INFO   ] Network monitor stopped
+[2026-08-14 23:55:47] [INFO   ] Firewall engine stopped
+[2026-08-14 23:55:50] [INFO   ] Packet filter initialized
+[2026-08-14 23:55:50] [INFO   ] Rule manager module initialized
+[2026-08-14 23:55:50] [INFO   ] Added new rule: Block NetBIOS / RPC Endpoint Mapper Inbound
+[2026-08-14 23:55:50] [INFO   ] Added new rule: Block SMB / CIFS Direct Host Inbound
+[2026-08-14 23:55:50] [INFO   ] Added new rule: Block RDP Remote Desktop Inbound
+[2026-08-14 23:55:50] [INFO   ] Added new rule: Allow HTTP Web Outbound
+[2026-08-14 23:55:50] [INFO   ] Added new rule: Allow HTTPS Secure Web Outbound
+[2026-08-14 23:55:50] [INFO   ] Added new rule: Allow DNS Query Outbound
+[2026-08-14 23:55:50] [INFO   ] Loaded 6 rule(s) from config/default_rules.conf
+[2026-08-14 23:55:50] [INFO   ] Network monitor initialized
+[2026-08-14 23:55:50] [INFO   ] Firewall engine initialized successfully
+[2026-08-14 23:55:50] [INFO   ] Saved 6 rule(s) to config/default_rules.conf
+[2026-08-14 23:55:50] [INFO   ] Cleared all rules
+[2026-08-14 23:56:33] [INFO   ] Packet filter initialized
+[2026-08-14 23:56:33] [INFO   ] Rule manager module initialized
+[2026-08-14 23:56:33] [INFO   ] Added new rule: Block NetBIOS / RPC Endpoint Mapper Inbound
+[2026-08-14 23:56:33] [INFO   ] Added new rule: Block SMB / CIFS Direct Host Inbound
+[2026-08-14 23:56:33] [INFO   ] Added new rule: Block RDP Remote Desktop Inbound
+[2026-08-14 23:56:33] [INFO   ] Added new rule: Allow HTTP Web Outbound
+[2026-08-14 23:56:33] [INFO   ] Added new rule: Allow HTTPS Secure Web Outbound
+[2026-08-14 23:56:33] [INFO   ] Added new rule: Allow DNS Query Outbound
+[2026-08-14 23:56:33] [INFO   ] Loaded 6 rule(s) from config/default_rules.conf
+[2026-08-14 23:56:33] [INFO   ] Network monitor initialized
+[2026-08-14 23:56:33] [INFO   ] Firewall engine initialized successfully
+[2026-08-14 23:56:33] [INFO   ] Saved 6 rule(s) to config/default_rules.conf
+[2026-08-14 23:56:33] [INFO   ] Cleared all rules
+[2026-08-14 23:56:55] [INFO   ] Packet filter initialized
+[2026-08-14 23:56:55] [INFO   ] Rule manager module initialized
+[2026-08-14 23:56:55] [INFO   ] Added new rule: Block NetBIOS / RPC Endpoint Mapper Inbound
+[2026-08-14 23:56:55] [INFO   ] Added new rule: Block SMB / CIFS Direct Host Inbound
+[2026-08-14 23:56:55] [INFO   ] Added new rule: Block RDP Remote Desktop Inbound
+[2026-08-14 23:56:55] [INFO   ] Added new rule: Allow HTTP Web Outbound
+[2026-08-14 23:56:55] [INFO   ] Added new rule: Allow HTTPS Secure Web Outbound
+[2026-08-14 23:56:55] [INFO   ] Added new rule: Allow DNS Query Outbound
+[2026-08-14 23:56:55] [INFO   ] Loaded 6 rule(s) from config/default_rules.conf
+[2026-08-14 23:56:55] [INFO   ] Network monitor initialized
+[2026-08-14 23:56:55] [INFO   ] Firewall engine initialized successfully
+[2026-08-14 23:56:55] [INFO   ] Starting firewall engine...
+[2026-08-14 23:56:55] [INFO   ] Network monitor initialized
+[2026-08-14 23:56:55] [INFO   ] Raw socket restricted (requires elevated administrator privileges). Operating network traffic sampler engine.
+[2026-08-14 23:56:55] [INFO   ] Firewall started and active
+[2026-08-14 23:57:05] [INFO   ] Stopping firewall engine...
+[2026-08-14 23:57:05] [INFO   ] Network monitor stopped
+[2026-08-14 23:57:05] [INFO   ] Firewall engine stopped
+[2026-08-14 23:57:05] [INFO   ] Saved 6 rule(s) to config/default_rules.conf
+[2026-08-14 23:57:05] [INFO   ] Cleared all rules
